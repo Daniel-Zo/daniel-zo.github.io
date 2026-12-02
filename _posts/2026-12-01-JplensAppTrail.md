@@ -12,11 +12,11 @@ tags: [JpLens, Python, 背单词]
 ```
 https://github.com/charlie-1206/jplens/releases
 ```
-- 直接使用桌面版可执行文件，可以下载：[Google Drive：jplens 下載資料夾]({https://drive.google.com/drive/folders/1jgPH6PXwAONz-EZF_ROnKzYLi_-DjPYu?usp=sharing})
+- 直接使用桌面版可执行文件，可以下载：[Google Drive：jplens 下載資料夾](https://drive.google.com/drive/folders/1jgPH6PXwAONz-EZF_ROnKzYLi_-DjPYu)
 
-- 想要修改 Source 下载地址：[Source code v0.5.0 (zip)]({https://github.com/charlie-1206/jplens/archive/refs/tags/v0.5.0.zip})
+- 想要修改 Source 下载地址：[Source code v0.5.0 (zip)](https://github.com/charlie-1206/jplens/archive/refs/tags/v0.5.0.zip)
 
-- 想在手机上使用，可直接下载 APK ，但是新增单词的功能不如桌面版好用。[charlie-learning-V.apk]({https://github.com/charlie-1206/jplens/releases/download/v0.5.0/charlie-learning-V.apk})
+- 想在手机上使用，可直接下载 APK ，但是新增单词的功能不如桌面版好用。[charlie-learning-V.apk](https://github.com/charlie-1206/jplens/releases/download/v0.5.0/charlie-learning-V.apk)
 
 ### 2. 构建Conda的单独环境
 
@@ -172,15 +172,20 @@ https://github.com/charlie-1206/jplens/releases
   ![alt text](/assets/images/JplensAppTrail/image-8.png)
 
 - 查了若干单词后，导出来的文件格式如下：
-  ![alt text](/assets/images/JplensAppTrail/image-9.png)
+
+    ![alt text](/assets/images/JplensAppTrail/image-9.png)
+
 
 ### 2. 网页端
 - 用 Gemini 自动生成了一个单词本+测验+导入功能的网页前端：[前端网页](/assets/files/JplensAppTrail/jplens_mobile.html) 。
 - 先导入桌面版导出来的单词本，然后在【挑战】功能里面，选择合适的范围开始测验。
-![alt text](/assets/images/JplensAppTrail/image-10.png)
-![alt text](/assets/images/JplensAppTrail/image-11.png)
+  ![alt text](/assets/images/JplensAppTrail/image-10.png)
+  
+  ![alt text](/assets/images/JplensAppTrail/image-11.png)
+
 - 做完测验还可以对错题进行巩固。
-![alt text](/assets/images/JplensAppTrail/image-12.png)
+  
+  ![alt text](/assets/images/JplensAppTrail/image-12.png)
 
 ## 📄 总结
 1. 从下载源码搭建环境，直到整个编译完成后上手试用，过程非常丝滑，必须给原Github主点赞👍上星⭐。
