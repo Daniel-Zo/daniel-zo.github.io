@@ -28,6 +28,7 @@ tags: [ 8D, QCC, PDCA,]
   - 2️⃣ 再转作业系统的JIT程度改善（价值流分析、生产布局优化、自动化、看板、拉式体系、一个流等等）
   
 ## 🔗 质量管理三阶段：
+
 | 项目       | 质量检验               | 统计质量控制           | 全面质量管理                                   |
 | :--------- | :--------------------- | :--------------------- | :--------------------------------------------- |
 | 管理范围   | 生产现场               | 生产过程+设计过程      | 产品质量形成全过程                             |
@@ -62,7 +63,9 @@ tags: [ 8D, QCC, PDCA,]
 - 简单说就是收集资料、积累信息、确认事实数据、粗略整理分析有无or是否完成的表格。主要有有两类：
   - 记录用检查表（例如下表中标记:正常✅/异常❌）
     ![alt text](/assets/images/QualityMgnt01/image-3.png)
+
   - 点检用检查表
+  
     ![alt text](/assets/images/QualityMgnt01/image-4.png)
 
 ### 5. 因果图
@@ -77,31 +80,34 @@ tags: [ 8D, QCC, PDCA,]
   - 原因罗列型
 
     无限制罗列所有发现的原因，再整理它们之间的关系，最后得出一致的因果分析图。但是工作量巨大，仅适合于“攻关”分析。
-  ![alt text](/assets/images/QualityMgnt01/image-5.png){: w="300" }
+  ![alt text](/assets/images/QualityMgnt01/image-5.png)
 
 ### 6. 分层图
 - 分层的原则：同一层次内的数据波动（或意见波动）幅度尽可能小，层与层之间差别尽量大。比如经常用：人机料法环测。
-  ![alt text](/assets/images/QualityMgnt01/image-6.png){: w="300" }
+
+  ![alt text](/assets/images/QualityMgnt01/image-6.png)
 
 
 ### 7. 柏拉图
 - 用横坐标标识影响因素，左纵坐标标识频数，右纵坐标标识累计频数（累计百分比）。体现“***关键的少数，次要的多数***”。
 
-  ![alt text](/assets/images/QualityMgnt01/image-7.png){: w="300" }
+  ![alt text](/assets/images/QualityMgnt01/image-7.png)
 
 
 ### 8. 散点图
 - 寻找质量因素之间的相关性紧密度的统计量化图。实际上，在寻找y的原因时，只可能在与y有显著密切相关关系的变量组中寻找，与y关系不密切者更不可能是y的原因。相关系统的计算一般通过软件来实现，根据样本数量和α系数，查相关系数检验表的相关系数，再算处相关系统的值，来得出结论。
   ![alt text](/assets/images/QualityMgnt01/image-8.png)
-  ![alt text](/assets/images/QualityMgnt01/image-9.png){: w="200" }
+  ![alt text](/assets/images/QualityMgnt01/image-9.png)
 
 ### 9. 直方图
 - 掌握质量特性值的离散程度、分布状态，进行稳定性分析。
-  ![alt text](/assets/images/QualityMgnt01/image-10.png){: w="300" }
+
+  ![alt text](/assets/images/QualityMgnt01/image-10.png)
 
 
 ### 10. 控制图
 - 横轴为时间线，中心线上下±3σ，8 条异样判断准则。在改进后才能继续绘制，一线比用，而且需要及时告警。统计学上证明这 8 条准则对应的现象出现的概率大体都等于或接近于 0.27% ，也就是：***小概率事件的发生*** 导致我们判定为异常。
+
   ![alt text](/assets/images/QualityMgnt01/image-11.png)
   
   8 准则如下：
@@ -133,6 +139,7 @@ tags: [ 8D, QCC, PDCA,]
 - 以客观存在的、经得起检验和推敲的事实和数据说话，建立《激励方案》，实行奖惩管理。
 
 ### 2. 活动步骤
+
   ![alt text](/assets/images/QualityMgnt01/image-12.png)
 
 ### 3. 分类
