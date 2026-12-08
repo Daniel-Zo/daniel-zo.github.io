@@ -80,7 +80,8 @@ tags: [ 8D, QCC, PDCA,]
   - 原因罗列型
 
     无限制罗列所有发现的原因，再整理它们之间的关系，最后得出一致的因果分析图。但是工作量巨大，仅适合于“攻关”分析。
-  ![alt text](/assets/images/QualityMgnt01/image-5.png)
+
+    ![alt text](/assets/images/QualityMgnt01/image-5.png)
 
 ### 6. 分层图
 - 分层的原则：同一层次内的数据波动（或意见波动）幅度尽可能小，层与层之间差别尽量大。比如经常用：人机料法环测。
