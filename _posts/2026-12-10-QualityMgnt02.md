@@ -18,7 +18,8 @@ tags: [ StEDE cube, IE, 5S ]
 - 评价频率：各工序每月至少 2 次。有异常情况的每月至少 4 次。
 - 评价组长每周至少一次陪同评价员做 StEDE 评价，检查其评价工作的有效性。
 - 评价组长每月做一次 StEDE 工位评价工作总结报告（工序不符合项的个数统计形成图、不符合项问题的类型分布状况），在月末对上月所有评价的不符合项进行跟踪，验证其改进状况，判定其改进状况是否可行。
-![alt text](/assets/images/QualityMgnt02/image.png)
+
+  ![alt text](/assets/images/QualityMgnt02/image.png)
 
   
 ## 🧲 POKAYOKE 防错法：
